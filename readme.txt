@@ -4,7 +4,7 @@ Tags: campaign monitor, contact form 7, wpforms, gravity forms, fluent forms
 Requires at least: 6.7
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 26.12.17.15
+Stable tag: 26.12.19.11
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -146,6 +146,10 @@ The plugin sends only the fields you map, and only to Campaign Monitor. Nothing 
 == Changelog ==
 
 For the full changelog with details, see the [release history](https://clicksyncr.com/integrations/campaign-monitor#changelog).
+
+= 26.12.19.11 =
+
+[Version 26.12.19.11 release notes](https://clicksyncr.com/integrations/campaign-monitor#26.12.19.11)
 
 = 26.12.17.15 =
 

@@ -3,7 +3,7 @@
  * Plugin Name: ClickSyncr for Campaign Monitor – Contact Form 7, WPForms, Gravity Forms, Ninja Forms, Fluent Forms, Formidable & Forminator
  * Plugin URI: https://clicksyncr.com/integrations/campaign-monitor
  * Description: Connect your forms to Campaign Monitor. Sync every submission from Contact Form 7, WPForms, Gravity Forms, Ninja Forms, Fluent Forms, Formidable, or Forminator to a Campaign Monitor list as a subscriber, with per-list field mapping and consent control.
- * Version: 26.12.17.15
+ * Version: 26.12.19.11
  * Author: ClickSyncr
  * Author URI: https://profiles.wordpress.org/clicksyncr
  * License: GPL v2 or later
